@@ -19,3 +19,6 @@ Thumbs.db
 *.swp
 .idea/
 .vscode/
+
+# oh-my-openagent cache (runtime state, never commit)
+.omo/
